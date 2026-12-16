@@ -1,4 +1,4 @@
-# College-Programs
+# College-Omniverse
 # Programming Portfolio
 
 Welcome to my repository! 
